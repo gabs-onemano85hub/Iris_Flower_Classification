@@ -108,19 +108,11 @@ predict_iris_flower(
     5.1,
     3.5,
     1.4,
-    0.2
-)
+    0.2)
 Example result:
 Predicted Iris Species: setosa
 Prediction Confidence: 97.21%
 Project Files
-Iris-Flower-Classification/
-│
-├── Iris_Flower_Classification.ipynb
-├── iris_flower_classifier.joblib
-├── iris_pairplot.png
-├── iris_confusion_matrix.png
-└── README.md
 Key Findings
 •	The dataset was balanced, with 50 samples per species.
 •	Petal measurements provided strong discriminatory information.
